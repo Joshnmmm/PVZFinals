@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "vmArgs": "--module-path \"c:/JavaFX/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml,javafx.web",
+      "mainClass": "application.Main",
+      "projectName": "PVZFinals_7e24a870",
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "vmArgs": "--module-path \"c:/JavaFX/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml,javafx.web",
+      "mainClass": "${file}",
+    }
+  ]
+}
